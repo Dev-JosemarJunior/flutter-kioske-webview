@@ -1,12 +1,12 @@
 {
-    "name": "kiosk_webview",
-    "short_name": "kiosk_webview",
+    "name": "Portal Diário TV",
+    "short_name": "Portal Diário",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FFFFFF",
+    "theme_color": "#081E5B",
+    "description": "Portal Diário TV — kiosk WebView para Fire TV / Android TV.",
+    "orientation": "landscape-primary",
     "prefer_related_applications": false,
     "icons": [
         {
