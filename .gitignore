@@ -48,5 +48,5 @@ app.*.map.json
 /linux/
 /macos/
 /windows/
-/test/
+# Keep Dart tests under test/ tracked (auth/ui/webview gates).
 .env
